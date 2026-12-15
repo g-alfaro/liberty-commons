@@ -35,3 +35,6 @@ python_version = "3.11"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"spec/provenance.schema.json" = "liberty_commons/provenance.schema.json"

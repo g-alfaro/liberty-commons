@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/liberty-commons/spec/0.1/provenance.schema.json",
+  "title": "Liberty Commons provenance, v0.1",
+  "description": "A sentence-level cited answer about public records, or an explicit abstention.",
+  "type": "object",
+  "required": [
+    "spec_version",
+    "abstained"
+  ],
+  "properties": {
+    "spec_version": {
+      "const": "0.1"
+    },
+    "question_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "abstained": {
+      "type": "boolean"
+    },
+    "sentences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sentence"
+      }
+    },
+    "abstention": {
+      "$ref": "#/$defs/abstention"
+    }
+  },
+  "oneOf": [
+    {
+      "title": "Answer",
+      "properties": {
+        "abstained": {
+          "const": false
+        }
+      },
+      "required": [
+        "sentences"
+      ],
+      "not": {
+        "required": [
+          "abstention"
+        ]
+      }
+    },
+    {
+      "title": "Abstention",
+      "properties": {
+        "abstained": {
+          "const": true
+        }
+      },
+      "required": [
+        "abstention"
+      ],
+      "not": {
+        "required": [
+          "sentences"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "provenance_class": {
+      "enum": [
+        "official_record",
+        "human_correction",
+        "machine_transcript",
+        "ai_inference"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sentence": {
+      "type": "object",
+      "required": [
+        "text",
+        "provenance_class",
+        "class_declared_by",
+        "evidence"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance_class": {
+          "$ref": "#/$defs/provenance_class"
+        },
+        "class_declared_by": {
+          "description": "Who states the class. The source for the first three classes; the system itself for ai_inference. The class is never deduced.",
+          "enum": [
+            "source",
+            "system"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance_class": {
+                "const": "ai_inference"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "class_declared_by": {
+                "const": "system"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "class_declared_by": {
+                "const": "source"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source",
+        "url",
+        "published_date",
+        "quoted_fragment",
+        "data_cutoff_date"
+      ],
+      "properties": {
+        "source": {
+          "type": "object",
+          "required": [
+            "body",
+            "document_type",
+            "official_id"
+          ],
+          "properties": {
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "document_type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "official_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://\\S+$"
+        },
+        "published_date": {
+          "$ref": "#/$defs/date"
+        },
+        "quoted_fragment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data_cutoff_date": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "additionalProperties": false
+    },
+    "abstention": {
+      "type": "object",
+      "required": [
+        "reason",
+        "sources_consulted"
+      ],
+      "properties": {
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources_consulted": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "body",
+              "url"
+            ],
+            "properties": {
+              "body": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://\\S+$"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
