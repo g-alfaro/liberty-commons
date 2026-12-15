@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "liberty-commons"
+version = "0.1.0.dev0"
+description = "Open provenance spec and evaluation harness for answers grounded in public records."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Gabriela Alfaro", email = "gabriela.alfaro@libertycontext.com" }]
+dependencies = ["jsonschema>=4.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.10", "types-jsonschema"]
+
+[project.scripts]
+liberty-commons = "liberty_commons.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["liberty_commons"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+files = ["liberty_commons"]
+python_version = "3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
