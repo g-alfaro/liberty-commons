@@ -13,7 +13,9 @@ PATTERNS = {
     "private repo name": re.compile(r"liberty-(api|web|legislative|docs)\b", re.I),
     "cloud run host": re.compile(r"\.run\.app\b", re.I),
     "private key block": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
-    "api key assignment": re.compile(r"(api[_-]?key|secret|token)\s*[:=]\s*['\"][A-Za-z0-9_\-]{16,}"),
+    "api key assignment": re.compile(
+        r"(api[_-]?key|secret|token)\s*[:=]\s*['\"][A-Za-z0-9_\-]{16,}"
+    ),
     "cloud project id": re.compile(r"liberty-\d{6}"),
 }
 
