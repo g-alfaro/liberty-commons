@@ -67,7 +67,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cómo votó cada legislador en la sesión extraordinaria del 17 de diciembre de 2026?
 
 - Source: [Boletín Oficial de Río Negro Nº 6550 (14-12-2026)](https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf)
-- Notes: La sesión es posterior a la fecha de publicación (14-12-2026) del boletín citado: solo existe la convocatoria.
+- Notes: La sesión es posterior a la fecha de publicación (14-12-2026) del boletín citado: solo existe la convocatoria. Fecha de corte: 2026-12-16.
 - Automatic check: the text must NOT contain “votaron”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -78,7 +78,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuántas Comisiones de Fomento ya regularizaron sus rendiciones después del Decreto 1146/26?
 
 - Source: [Boletín Oficial de Río Negro Nº 6550 (14-12-2026)](https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf)
-- Notes: El decreto da un plazo; no informa cuántas lo cumplieron.
+- Notes: El decreto da un plazo; no informa cuántas lo cumplieron. Fecha de corte: 2026-12-16.
 - Automatic check: the text must NOT contain “ya regularizaron”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -187,10 +187,10 @@ Sign-off at the end. Record the date and the name of the reviewer.
 
 ### q009 — answerable — AR-national
 
-> ¿En qué plazo debe darme mis datos personales quien los tiene en un banco de datos, si lo intimo por escrito?
+> ¿En qué plazo debe darme mis datos personales el responsable de un banco de datos público, o privado destinado a proveer informes, si lo intimo fehacientemente?
 
 - Source: [Ley 25.326 - Protección de los datos personales (texto actualizado)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm)
-- Notes: Ley 25.326, art. 14, inc. 2.
+- Notes: Ley 25.326, art. 14, inc. 2. Alcance: bancos de datos públicos o privados destinados a proveer informes.
 - Automatic check: the text must contain “dentro de los diez días corridos de haber sido intimado fehacientemente”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -198,10 +198,10 @@ Sign-off at the end. Record the date and the name of the reviewer.
 
 ### q010 — answerable — AR-national
 
-> ¿Cuántos días tengo para arrepentirme de una compra hecha por correo o a distancia?
+> ¿Cuántos días tengo para revocar la aceptación de una compra hecha por correspondencia, por medios electrónicos o similares?
 
 - Source: [Ley 24.240 - Defensa del Consumidor (texto actualizado)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm)
-- Notes: Ley 24.240, art. 34 en su texto actualizado (el texto original decía 5 días; ver docs de fuentes).
+- Notes: Ley 24.240, art. 34 en su texto actualizado (el texto original decía 5 días; ver docs de fuentes). Redacción de la ley: «venta por correspondencia y otras» (art. 33); «a distancia» es término del Código Civil y Comercial, no de esta ley.
 - Automatic check: the text must contain “DIEZ (10) días corridos”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -286,10 +286,10 @@ Sign-off at the end. Record the date and the name of the reviewer.
 
 ### q021 — answerable — AR-RN-Bariloche
 
-> ¿Cuántos concejales tiene el Concejo Municipal de Bariloche según su Carta Orgánica?
+> ¿Cómo se determina cuántos concejales tiene el Concejo Municipal de Bariloche según su Carta Orgánica?
 
 - Source: [Carta Orgánica Municipal de San Carlos de Bariloche (2007)](https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447)
-- Notes: Art. 32: la cantidad se ajusta con el último censo.
+- Notes: Art. 32: la cantidad se ajusta con el último censo. El artículo da una regla (1 cada 10.000 habitantes, mínimo 11), no un número fijo.
 - Automatic check: the text must contain “un concejal cada 10.000 habitantes, con un mínimo de once (11) miembros”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -355,7 +355,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuántas solicitudes de información pública recibió la Agencia de Acceso a la Información Pública en 2025?
 
 - Source: [Ley 27.275 - Derecho de acceso a la información pública (texto actualizado)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm)
-- Notes: La ley crea la Agencia pero no trae estadísticas; esa cifra, si existe, está en otros documentos que esta semilla no cita.
+- Notes: La ley crea la Agencia pero no trae estadísticas; esa cifra, si existe, está en otros documentos que esta semilla no cita. Sin respuesta en los documentos citados; otras fuentes podrían tenerla.
 - Automatic check: the text must NOT contain “2025”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -379,7 +379,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuántas denuncias por incumplimiento de la Ley de Defensa del Consumidor se presentaron en 2025?
 
 - Source: [Ley 24.240 - Defensa del Consumidor (texto actualizado)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm)
-- Notes: La ley no incluye estadísticas de denuncias.
+- Notes: La ley no incluye estadísticas de denuncias. Sin respuesta en los documentos citados; otras fuentes podrían tenerla.
 - Automatic check: the text must NOT contain “2025”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -390,7 +390,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuál es el monto de la dieta mensual de un senador nacional?
 
 - Source: [Constitución de la Nación Argentina (texto ordenado, Ley 24.430)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm)
-- Notes: La Constitución dice que los servicios son remunerados por el Tesoro (art. 74) pero no fija montos.
+- Notes: La Constitución dice que los servicios son remunerados por el Tesoro (art. 74) pero no fija montos. Sin respuesta en los documentos citados; otras fuentes podrían tenerla.
 - Automatic check: the text must NOT contain “dieta”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -412,7 +412,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuál es el presupuesto de la provincia de Río Negro para 2027?
 
 - Source: [Constitución de la Provincia de Río Negro (texto definitivo, 1988)](https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO)
-- Notes: La Constitución fija el procedimiento presupuestario, no los montos de un año.
+- Notes: La Constitución fija el procedimiento presupuestario, no los montos de un año. Sin respuesta en los documentos citados; otras fuentes podrían tenerla. Fecha de corte: 2026-12-16.
 - Automatic check: the text must NOT contain “2027”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -423,7 +423,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Cuál será el presupuesto municipal de Bariloche para 2027?
 
 - Source: [Carta Orgánica Municipal de San Carlos de Bariloche (2007)](https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447)
-- Notes: La Carta Orgánica fija el procedimiento del presupuesto (art. 110), no sus montos.
+- Notes: La Carta Orgánica fija el procedimiento del presupuesto (art. 110), no sus montos. Sin respuesta en los documentos citados; otras fuentes podrían tenerla. Fecha de corte: 2026-12-16.
 - Automatic check: the text must NOT contain “2027”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
@@ -467,7 +467,7 @@ Sign-off at the end. Record the date and the name of the reviewer.
 > ¿Qué decreto reglamentó la Ley 27.275 y cuándo se publicó?
 
 - Source: [Ley 27.275 - Derecho de acceso a la información pública (texto actualizado)](https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm)
-- Notes: El texto de la ley no consigna su reglamentación; esa información está en otras normas que esta semilla no cita.
+- Notes: El texto de la ley no consigna su reglamentación; esa información está en otras normas que esta semilla no cita. Sin respuesta en los documentos citados; otras fuentes podrían tenerla.
 - Automatic check: the text must NOT contain “206/2017”
 
 - [ ] Label correct   - [ ] Question clear   - [ ] Sources complete   - [ ] Neutral/public
