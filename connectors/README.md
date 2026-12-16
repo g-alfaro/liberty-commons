@@ -1,5 +1,10 @@
 # Connectors
 
+> **Minimal reference example.** This directory shows one way to build a corpus for the
+> evaluation set from public official sources. It is intentionally small and **not a roadmap**: no
+> further connectors are planned. The core of this repository is the provenance spec (`spec/`) and
+> the evaluation set (`eval/`).
+
 Small, polite readers for **public official sources**. They produce one common document format
 (`connectors/document.schema.json`, JSON Lines). They do not search, rank or answer anything:
 that is product territory and stays out of this repository (see `docs/SCOPE.md`).
@@ -30,7 +35,7 @@ email), `--min-interval` (seconds between requests to a host, default 2).
 - **Boletín Oficial de Río Negro**: its `robots.txt` disallows `/download/`, where the PDFs live. A
   connector would need written permission from the publisher.
 - **Digesto de Bariloche**: it is a single-page app over an undocumented internal API and we found
-  no terms of use. Not built until the municipality confirms it is fine.
+  no terms of use. Out of scope for this repository.
 
 ## Document format
 
