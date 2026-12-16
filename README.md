@@ -43,6 +43,8 @@ This repository is separate from the product Liberty Context. It does **not** co
 - data about customers or users;
 - keys, internal addresses or deployment settings.
 
+**Liberty Context is proprietary and is not open source.** It is not published here or anywhere else, and the open licenses of this repository do not apply to it. The names and logos are trademarks; see [TRADEMARKS.md](TRADEMARKS.md) before using them or naming a fork.
+
 The two example systems are deliberately trivial. They are not Liberty Context and they are not a good way to answer questions. Everything here was written from scratch as a minimal reference. See [docs/SCOPE.md](docs/SCOPE.md).
 
 ## The one rule that matters
