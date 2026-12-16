@@ -58,13 +58,23 @@ def _semantic_errors(answer: dict[str, Any]) -> list[str]:
     return errors
 
 
+def _readable(error: Any) -> str:
+    """Short message; the default oneOf message dumps the whole document."""
+    if error.validator == "oneOf" and not error.absolute_path:
+        return (
+            "must be either an answer (sentences, no abstention) "
+            "or an abstention (abstention, no sentences), not both and not neither"
+        )
+    return str(error.message)
+
+
 def validate_answer(answer: Any) -> ValidationResult:
     """Return every problem found in ``answer``; an empty list means it is valid."""
     if not isinstance(answer, dict):
         return ValidationResult(["answer must be a JSON object"])
     validator = Draft202012Validator(load_schema())
     errors = sorted(
-        f"{'/'.join(str(p) for p in e.absolute_path) or '<root>'}: {e.message}"
+        f"{'/'.join(str(p) for p in e.absolute_path) or '<root>'}: {_readable(e)}"
         for e in validator.iter_errors(answer)
     )
     if not errors:

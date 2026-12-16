@@ -67,3 +67,18 @@ def test_blank_fragment_rejected_by_semantic_rule() -> None:
     answer["sentences"][0]["evidence"][0]["quoted_fragment"] = "   "  # type: ignore[index]
     result = validate_answer(answer)
     assert not result.ok and any("blank" in e for e in result.errors)
+
+
+def test_one_of_failure_has_a_short_readable_message() -> None:
+    result = validate_answer(
+        {
+            "spec_version": "0.1",
+            "abstained": True,
+            "abstention": {
+                "reason": "x",
+                "sources_consulted": [{"body": "b", "url": "https://e.org/"}],
+            },
+            "sentences": [],
+        }
+    )
+    assert result.errors and all(len(e) < 200 for e in result.errors)
