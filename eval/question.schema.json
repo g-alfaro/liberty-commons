@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Liberty Commons evaluation question, v0.1",
+  "description": "One line of a questions JSONL file. 'answerable' is relative to the documents listed in expected_sources.",
+  "type": "object",
+  "required": ["id", "jurisdiction", "question", "answerable", "expected_sources", "notes"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^q[0-9]{3,}$" },
+    "jurisdiction": { "type": "string", "pattern": "^AR(-[A-Za-z0-9]+)*$" },
+    "question": { "type": "string", "minLength": 1 },
+    "answerable": { "type": "boolean" },
+    "expected_sources": {
+      "description": "Official URLs the system should cite (answerable) or the documents that were checked and do not contain the answer (not answerable).",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^https?://\\S+$" }
+    },
+    "expected_provenance": {
+      "description": "Optional. Class each expected source should carry when cited.",
+      "type": "object",
+      "additionalProperties": {
+        "enum": ["official_record", "human_correction", "machine_transcript", "ai_inference"]
+      }
+    },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

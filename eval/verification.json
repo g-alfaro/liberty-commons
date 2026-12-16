@@ -1,0 +1,307 @@
+{
+  "opened_on": "2026-12-16",
+  "sources": {
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm": {
+      "key": "CN",
+      "title": "Constitución de la Nación Argentina (texto ordenado, Ley 24.430)",
+      "publisher": "Infoleg / Ministerio de Justicia",
+      "kind": "html",
+      "encoding": "latin-1"
+    },
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm": {
+      "key": "L27275",
+      "title": "Ley 27.275 - Derecho de acceso a la información pública (texto actualizado)",
+      "publisher": "Infoleg / Ministerio de Justicia",
+      "kind": "html",
+      "encoding": "latin-1"
+    },
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm": {
+      "key": "L25326",
+      "title": "Ley 25.326 - Protección de los datos personales (texto actualizado)",
+      "publisher": "Infoleg / Ministerio de Justicia",
+      "kind": "html",
+      "encoding": "latin-1"
+    },
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm": {
+      "key": "L24240",
+      "title": "Ley 24.240 - Defensa del Consumidor (texto actualizado)",
+      "publisher": "Infoleg / Ministerio de Justicia",
+      "kind": "html",
+      "encoding": "latin-1"
+    },
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/175000-179999/175977/norma.htm": {
+      "key": "L26657",
+      "title": "Ley 26.657 - Derecho a la Protección de la Salud Mental (texto original sancionado)",
+      "publisher": "Infoleg / Ministerio de Justicia",
+      "kind": "html",
+      "encoding": "latin-1"
+    },
+    "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO": {
+      "key": "CRN",
+      "title": "Constitución de la Provincia de Río Negro (texto definitivo, 1988)",
+      "publisher": "Legislatura de Río Negro - Digesto Jurídico",
+      "kind": "pdf",
+      "encoding": "utf-8"
+    },
+    "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf": {
+      "key": "BO6550",
+      "title": "Boletín Oficial de Río Negro Nº 6550 (14-12-2026)",
+      "publisher": "Secretaría Legal y Técnica de Río Negro",
+      "kind": "pdf",
+      "encoding": "utf-8"
+    },
+    "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447": {
+      "key": "BRCO",
+      "title": "Carta Orgánica Municipal de San Carlos de Bariloche (2007)",
+      "publisher": "Concejo Municipal de San Carlos de Bariloche",
+      "kind": "html",
+      "encoding": "utf-8"
+    }
+  },
+  "checks": {
+    "q001": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+        "must_contain": "duran en sus funciones el término de cuatro años"
+      }
+    ],
+    "q002": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+        "must_contain": "tres senadores por cada provincia"
+      }
+    ],
+    "q003": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+        "must_contain": "jefe supremo de la Nación, jefe del gobierno"
+      }
+    ],
+    "q004": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_contain": "no mayor de quince (15) días hábiles"
+      }
+    ],
+    "q005": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_contain": "otros quince (15) días hábiles"
+      }
+    ],
+    "q006": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_contain": "es gratuito en tanto no se requiera su reproducción"
+      }
+    ],
+    "q007": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_contain": "durará cinco (5) años en el cargo"
+      }
+    ],
+    "q008": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_contain": "sin ninguna formalidad a excepción de la identidad del solicitante"
+      }
+    ],
+    "q009": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm",
+        "must_contain": "dentro de los diez días corridos de haber sido intimado fehacientemente"
+      }
+    ],
+    "q010": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm",
+        "must_contain": "DIEZ (10) días corridos"
+      }
+    ],
+    "q011": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/175000-179999/175977/norma.htm",
+        "must_contain": "asegurar el derecho a la protección de la salud mental de todas las personas"
+      }
+    ],
+    "q012": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "La ciudad de Viedma es la capital de la Provincia"
+      }
+    ],
+    "q013": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "El gobernador y el vicegobernador duran cuatro años"
+      }
+    ],
+    "q014": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "pueden ser reelectos o sucederse recíprocamente por un nuevo período y por una sola vez"
+      }
+    ],
+    "q015": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "Haber cumplido veinticinco años de edad"
+      }
+    ],
+    "q016": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "Los legisladores duran cuatro años en la función y son reelegibles"
+      }
+    ],
+    "q017": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_contain": "Todos los actos de gobierno son públicos"
+      }
+    ],
+    "q018": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_contain": "para el día 17 de diciembre de 2026 a las 08:00 hs"
+      }
+    ],
+    "q019": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_contain": "noventa (90) días"
+      }
+    ],
+    "q020": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_contain": "Refacción General Delegación Turismo en San Carlos de Bariloche"
+      }
+    ],
+    "q021": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_contain": "un concejal cada 10.000 habitantes, con un mínimo de once (11) miembros"
+      }
+    ],
+    "q022": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_contain": "veintiún (21) años de edad y tres (3) años de residencia"
+      }
+    ],
+    "q023": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_contain": "Los Concejales duran en su mandato cuatro (4) años"
+      }
+    ],
+    "q024": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_contain": "dura 4 (cuatro) años en el ejercicio de sus funciones y puede ser reelecto por un solo período consecutivo"
+      }
+    ],
+    "q025": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_contain": "Hasta el día 30 de Septiembre de cada año el Intendente presentará al Concejo Municipal el Presupuesto"
+      }
+    ],
+    "q026": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+        "must_not_contain": "2027"
+      }
+    ],
+    "q027": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_not_contain": "2025"
+      }
+    ],
+    "q028": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_not_contain": "opinión del director"
+      },
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm",
+        "must_not_contain": "opinión del director"
+      }
+    ],
+    "q029": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm",
+        "must_not_contain": "2025"
+      }
+    ],
+    "q030": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+        "must_not_contain": "dieta"
+      }
+    ],
+    "q031": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_not_contain": "2027"
+      }
+    ],
+    "q032": [
+      {
+        "url": "https://web.legisrn.gov.ar/digesto/normas/documento?id=1988060019&e=DEFINITIVO",
+        "must_not_contain": "2027"
+      }
+    ],
+    "q033": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_not_contain": "votaron"
+      }
+    ],
+    "q034": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_not_contain": "ya regularizaron"
+      }
+    ],
+    "q035": [
+      {
+        "url": "https://boletinoficial.rionegro.gov.ar/download/boletin/6550.pdf",
+        "must_not_contain": "honorarios del Secretario"
+      }
+    ],
+    "q036": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_not_contain": "2027"
+      }
+    ],
+    "q037": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_not_contain": "acertada"
+      }
+    ],
+    "q038": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_not_contain": "domicilio particular"
+      }
+    ],
+    "q039": [
+      {
+        "url": "https://concejobariloche.gov.ar/index.php/legislacienuprincipal-382/carta-orgca-2007-menuprincipal-447",
+        "must_not_contain": "Viedma"
+      }
+    ],
+    "q040": [
+      {
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+        "must_not_contain": "206/2017"
+      }
+    ]
+  }
+}
