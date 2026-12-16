@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.org/liberty-commons/spec/0.1/provenance.schema.json",
+  "$id": "https://raw.githubusercontent.com/g-alfaro/liberty-commons/main/spec/provenance.schema.json",
   "title": "Liberty Commons provenance, v0.1",
   "description": "A sentence-level cited answer about public records, or an explicit abstention.",
   "type": "object",
