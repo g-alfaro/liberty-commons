@@ -31,7 +31,7 @@ En Argentina, la [Ley 27.275](https://servicios.infoleg.gob.ar/infolegInternet/a
 | [`liberty_commons/examples/`](liberty_commons/examples/) | Dos sistemas de juguete, solo para mostrar cómo se usa el arnés. |
 | [`docs/`](docs/) | El [alcance](docs/SCOPE.md) y la [guía de evaluación](docs/eval.md). |
 
-`connectors/` está vacío a propósito. Los conectores para fuentes oficiales quedan para una versión posterior.
+`connectors/` tiene lectores respetuosos de fuentes oficiales públicas (hoy, el Boletín Oficial nacional, primera sección). Ver `connectors/README.md`.
 
 ## Qué no incluye
 

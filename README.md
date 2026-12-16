@@ -31,7 +31,7 @@ In Argentina, [Ley 27.275](https://servicios.infoleg.gob.ar/infolegInternet/anex
 | [`liberty_commons/examples/`](liberty_commons/examples/) | Two toy systems, only to show how to use the harness. |
 | [`docs/`](docs/) | [Scope](docs/SCOPE.md) and [evaluation guide](docs/eval.md). |
 
-`connectors/` is empty on purpose. Connectors for official sources are planned for a later version.
+`connectors/` holds polite readers for public official sources (currently the national Boletín Oficial, first section). See `connectors/README.md`.
 
 ## What is not included
 

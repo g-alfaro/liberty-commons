@@ -47,3 +47,18 @@ def test_build_client_rejects_an_anonymous_user_agent() -> None:
 
 def test_listing_url_is_the_first_section() -> None:
     assert LISTING_URL.endswith("/seccion/primera")
+
+
+def test_cli_reports_transport_failure_without_a_traceback(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    def transport(url: str, user_agent: str) -> Response:
+        raise cli.TransportError(f"{url}: connection reset")
+
+    monkeypatch.setattr(
+        cli,
+        "build_client",
+        lambda args: PoliteClient(UA, transport=transport, min_interval=0, sleep=lambda _: None),
+    )
+    assert cli.main(["connectors", "bora"]) == 1
+    assert "error:" in capsys.readouterr().err

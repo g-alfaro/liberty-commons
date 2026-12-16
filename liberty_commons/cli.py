@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from liberty_commons.connectors import PoliteClient
+from liberty_commons.connectors import PoliteClient, RobotsDisallowedError, TransportError
 from liberty_commons.connectors.bora import fetch_current_edition
 from liberty_commons.eval import load_answers, load_questions, score, to_markdown
 from liberty_commons.examples.systems import always_abstain, keyword_search, load_corpus
@@ -36,7 +36,11 @@ def build_client(args: argparse.Namespace) -> PoliteClient:
 
 
 def _cmd_connectors_bora(args: argparse.Namespace) -> int:
-    result = fetch_current_edition(build_client(args), limit=args.limit)
+    try:
+        result = fetch_current_edition(build_client(args), limit=args.limit)
+    except (TransportError, RobotsDisallowedError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
     text = "".join(doc.to_json_line() + "\n" for doc in result.documents)
     if args.out:
         args.out.write_text(text, encoding="utf-8")
